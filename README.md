@@ -6,7 +6,7 @@ My interview-prep workspace, run with Claude as a tutor. Progress lives here so 
 | Track | Tracker | Goal |
 |---|---|---|
 | NeetCode 75 (Blind 75) | [progress/neetcode-150.md](progress/neetcode-150.md) — rows marked **75** | Do first |
-| NeetCode 150 | [progress/neetcode-150.md](progress/neetcode-150.md) | After the 75 |
+| NeetCode 150 | [progress/neetcode-150.md](progress/neetcode-150.md) · plan: [progress/study-plan.md](progress/study-plan.md) | 12 weeks from Dec 7 |
 | System Design | [progress/system-design.md](progress/system-design.md) | Core 12 ★ first |
 
 ## Layout
